@@ -1,0 +1,16 @@
+.arrow{
+    transform: translateY(16px);
+    animation: upanddown 1000ms infinite alternate-reverse;
+    
+}
+
+@keyframes upanddown{
+    0%{
+        transform: translateY(0);
+    }
+
+    100%{
+        transform: translateY(16px);
+        
+    }
+} 
